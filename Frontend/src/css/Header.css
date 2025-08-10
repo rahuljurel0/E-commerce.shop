@@ -1,0 +1,34 @@
+header {
+  width: 100%;
+  padding: 20px 0;
+  background-color: rgba(0, 136, 255, 0.666);
+}
+header .logo {
+  font-size: 24px;
+}
+
+header .logo .shop-icon {
+  color: #fff;
+  margin-top: 4px;
+}
+
+header .logo span {
+  text-transform: capitalize;
+  margin-left: 10px;
+  color: #fff;
+}
+
+header nav ul li:not(:nth-last-of-type(1)) {
+  margin-right: 30px;
+}
+header nav ul li a {
+  color: #fff;
+  text-transform: capitalize;
+  font-size: 18px;
+}
+header .menu-bar {
+  display: none;
+  font-size: 22px;
+}
+
+

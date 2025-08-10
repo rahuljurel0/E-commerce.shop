@@ -1,0 +1,43 @@
+.banner-section {
+    padding: 50px 0;
+    background-color: #0c0909fa;
+  }
+  
+  .banner-image {
+    width: 100%;
+    /* max-width: 550px; */
+    border-radius: 10px;
+  }
+  
+  .banner-section .row .col{
+    width: 48%;
+  }
+  
+  
+  .banner-section .row .col h1{
+    color: #fff;
+    font-size: 42px;
+  }
+  .banner-section .row .col p{
+    color: #ccc;
+    text-transform: capitalize;
+  }
+    
+ .product-icon{
+    color: #fff;
+    font-size: 22px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    padding: 13px;
+    margin-right: 20px;
+ }
+ .dilivery{
+    background-color: rgba(241, 9, 191, 0.901);
+ }
+ .product{
+    background-color: rgba(0, 128, 0, 0.756);
+ }
+ .payment{
+    background-color: rgba(0, 0, 255, 0.786);
+ }
